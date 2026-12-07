@@ -253,6 +253,18 @@ python server.py --version
 Environment variables `FOLLOWER_GOALS_ENV` and `FOLLOWER_GOALS_PORT` can replace `--env` and `--port`.
 The settings file is re-read every cycle, so edits apply without a restart.
 
+**Advanced settings** (optional, in the same settings file):
+
+| Setting | Default | What it does |
+|---|---|---|
+| `TWITCH_EVERY` | `60` | Seconds between Twitch checks |
+| `YOUTUBE_EVERY` | `60` | Seconds between YouTube checks |
+| `TIKTOK_EVERY` | `300` | Seconds between TikTok checks |
+| `FACEBOOK_EVERY` | `300` | Seconds between Facebook checks |
+| `BROWSER_PATH` | auto-detected | Full path to Chrome, Edge or Chromium, if it isn't found automatically |
+
+Intervals below 15 seconds are raised to 15.
+
 ---
 
 ## 🩺 Troubleshooting
